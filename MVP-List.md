@@ -8,7 +8,7 @@
 * Logged out users are directed to a page displaying several recent recipes.  
 ## 2. Hosting on Heroku
 ## 3. Recipes
-* Logged in users can post recipes.  
+* Logged in users can post recipes and include an optional image.
 * Logged in users can edit their own recipes.  
 * Logged in users can delete their own recipes.  
 * All users can view a sampling of the most recent recipes.  
@@ -21,7 +21,7 @@
 * All users can see other users' collections.  
 
 ## 5. Reviews
-* Logged in users can post reviews on recipes.  
+* Logged in users can post reviews on recipes and include an optional image.
 * Logged in users can edit and delete their own reviews on recipes.  
 * All users can view reviews on recipes.  
 
