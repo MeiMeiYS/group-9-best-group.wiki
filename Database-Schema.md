@@ -1,71 +1,65 @@
 # **Database Schema**
-## `Roles`
+## `roles`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, unique          |
 
-* index on `email, unique: true`
 
-## `Images`
+## `images`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | url         | url       | not null              |
 
 
-## `TagCategories`
+## `tagcategories`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | name          | string    | not null, unique      |
 
-* index on `name, unique: true`
 
-## `Tags`
+## `tags`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | name          | string    | not null, unique               |
 | tagCategoryId | integer   | not null                       |
 
-* tagCategoryId references tagCategory table
+* tagCategoryId references `tagcategories` table
 
-## `StatusTypes`
+## `statustypes`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | type          | string    | not null, unique               |
 
-* index on `type, unique: true`
 
-## `Ingredients`
+## `ingredients`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | name          | string    | not null, unique               |
 
-* index on `name, unique: true`
 
-## `Measurements`
+## `measurements`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | type          | string    | not null, unique               |
 
-* index on `type, unique: true`
 
-## `UserRoles`
+## `userroles`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| userId        | integer   | not null, unique               |
+|uuserId        | integer   | not null, unique               |
 | roleId        | integer   | not null                       |
 
-* index on `userId, unique: true`
-* userId references users table
-* roleId references roles table
+* userId references `users` table
+* roleId references `roles` table
 
-## `Users`
+## `users`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
@@ -74,42 +68,40 @@
 | email         | string    | not null, unique               |
 | imageId       | integer   |                                |
 
-* index on `userName, unique: true`
-* index on `email, unique: true`
-* imageId references images table
+* imageId references `images` table
 
-## `Collections`
+## `collections`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | name          | string    | not null, unique               |
 | userId        | integer   | not null                       |
 
-* index on `name, unique: true`
-* userId references users table
+* userId references `users` table
 
-## `Recipes`
+## `recipes`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | name          | string    | not null                       |
+| description   | text      | not null                       |
 | userId        | integer   | not null                       |
-| steps         | string    | not null                       |
+| steps         | text      | not null                       |
 | imageId       | integer   |                                |
 
-* userId references users table
-* imageId references images table
+* userId references `users` table
+* imageId references `images` table
 
-## `RecipeCollections`
+## `recipecollections`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | recipeId      | integer   | not null                       |
 | collectionId  | integer   | not null                       |
 
-* recipeId references recipes table
-* collectionId references collections table
+* recipeId references `recipes` table
+* collectionId references `collections` table
 
-## `Reviews`
+## `reviews`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
@@ -119,30 +111,30 @@
 | imageId       | integer   |                                |
 | rating        | integer   | not null                       |
 
-* userId references users table
-* recipeId references recipes table
-* imageId references images table
+* userId references `users` table
+* recipeId references `recipes` table
+* imageId references `images` table
 
-## `RecipeTags`
+## `recipetags`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | tagId         | integer   | not null                       |
 | recipeId      | integer   | not null                       |
 
-* tagId references tags table
+* tagId references `tags` table
 
-## `RecipeStatus`
+## `recipestatuses`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | userId        | integer   | not null                       |
 | recipeId      | integer   | not null                       |
 | statusId      | integer   | not null                       |
 
-* userId references users table
-* recipeId references recipes table
-* statusId references statuses table
+* userId references `users` table
+* recipeId references `recipes` table
+* statusId references `statuses` table
 
-## `RecipeIngredients`
+## `recipeingredients`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | recipeId      | integer   | not null                       |
@@ -150,6 +142,6 @@
 | quantity      | numeric   | not null                       |
 | measurementId | integer   | not null                       |
 
-* recipeId references recipes table
-* ingredientId references ingredients table
-* measurementId references measurements table
+* recipeId references `recipes` table
+* ingredientId references `ingredients` table
+* measurementId references `measurements` table
