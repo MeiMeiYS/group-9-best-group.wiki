@@ -1,4 +1,5 @@
-# # ReciPeople
+# MVP List
+ReciPeople, A recipe sharing site, is a website for users to share their own recipes, look up others recipes, leave reviews/comments, and add your favorite recipe in your customize collections.
 
 ## 1. New account creation, log in, log out, and guest/demo login  
 * Users can sign up, log in, and log out.  
