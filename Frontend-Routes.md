@@ -44,8 +44,8 @@ This page displays a form with which a logged in user can edit their previous cr
 A logged in user can view their own profile image and collections at this page, user can also manage their own collection here.
 * GET /users/:id
 
-## `/users/:id/edit
-A logged in user can upload, update, and/or delete their own user icon image at this page.
+## `/users/:id/edit`
+### A logged in user can upload, update, and/or delete their own user icon image at this page.
 * GET /users/:id
 * POST /images/:userId
 
