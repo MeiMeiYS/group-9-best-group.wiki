@@ -37,4 +37,4 @@ Routes that return an HTML page that the user can interact with
 
 [Frontend Routes]: https://github.com/MeiMeiYS/group-9-best-group/wiki/Frontend-Routes
 
-[API Documentation (need to create)]: https://github.com/MeiMeiYS/group-9-best-group/wiki
+[API Documentation]: https://github.com/MeiMeiYS/group-9-best-group/wiki/API-Documentation
