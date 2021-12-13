@@ -4,10 +4,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Reviews/Comments
 
-* A logged in user may view, post, and delete one of their own Reviews/Comments, adding and removing it from the list of visible Reviews/Comments without causing a refresh/redirect.
+* A logged in user may post, view, and delete one of their own Reviews/Comments, adding and removing it from the list of visible Reviews/Comments without causing a refresh/redirect.
 
-  * `GET /api/reviews/:id`
   * `POST /api/reviews`
+  * `GET /api/reviews/:id`
   * `DELETE /api/reviews/:id`
 
 ## Collections
