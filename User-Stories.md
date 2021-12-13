@@ -191,23 +191,46 @@
 - [ ] When the user submits their review, the review will appear on the page.
 
 ### Viewing Reviews of a Recipe
-* As a logged in or logged out user, I can view all reviews on any recipe to determine whether I'd like to add it to a collection.
+* As a logged in or logged out user, when I am on a recipe’s (`/recipes/:recipeId`) page, I can view all reviews of the recipe
+    * to determine whether I'd like to add it to a collection.
+* As a logged-in user, when I am viewing my user page (`users/:userId`), I can view my 9 most recent reviews for any recipe.
 
 #### Acceptance Criteria
-- [ ] When I am on a recipe’s page, they can view the 9 most recent reviews left by any user on that recipe
-- [ ] As a logged-in user, when I am viewing my user-page, I can view their most 9 recent reviews for any recipe.
+- [ ] An authenticated or unauthenticated user can view all reivews on any recipe when viewing the `/recipes/:recipeId` page.
+- [ ] When an authenticated user is viewing their user page (`users/:userId`), they can view their 9 most recent reviews for any recipe.
 
 ### Editing a Review of a Recipe
-* As a logged in user, I can edit the recipes that I created so that I can fix any errors or make changes to a review that I had written prior.
+* As an authenticated user, when I am viewing the recipe reviews on the `/recipes/:recipeId` page, I can edit the reviews that I created
+    * so that I can fix any errors or make changes to a review that I had written prior.
+* I will see an interactable `Edit Review` button next to reviews that I created.
+* I will not be able to edit a review that I did not create.
+* When I clicked the `Edit Review` button, a form will pop up that will have the review in its current state in an editable text box.
+* When I enter invalid data on the `Edit Review` form, the page will inform me of the failed validations and repopulate the form with the valid entries
+    * so that I can try again without needing to refill every input field.
+* I will see a `Submit` button for my review.
+* When I click on the `Submit` button, my review will appear on the page
+    * If I have uploaded an image, it will also appear on the page.
 
 #### Acceptance Criteria
-- [ ] As a registered user, when I am viewing a comment that I had created, an edit button will be visible to me.
-- [ ] After pressing the button, I will see a form that is pre-filled with my review’s information. I can then change any review fields and re-submit if all required fields are provided.
-- [ ] If I attempt to update my review to include invalid values for any fields, the original review will remain.
+- [ ] When logged in users are viewing a recipe on the `/recipes/:recipeId` page, they will see an interactable `Edit Review` button next to reviews that they have created.
+- [ ] After pressing the button, they will see a form that is pre-filled with their review’s information. They can then change any review fields and re-submit if all required fields are provided.
+- [ ] Only the user who has left the review will be authorized to edit the review.
+- [ ] When the authorized user clicks the `Edit Review` button, a form will pop up that will have the review in its current state in an editable text box.
+- [ ] When users enter invalid data on the `Edit Review` form, the page will inform them of the failed validations and repopulate the form with the valid entries.
+- [ ] Users will see a `Submit` button for their review.
+- [ ] Users will be able to upload an image.
+- [ ] When the user submits their edited review, the review will appear on the page.
 
 ### Deleting a Review of a Recipe
-* As a logged in user, I can delete the reviews that I added to any recipe, so that when I no longer want my review to be displayed publicly, I can remove it from the site.
+* As a logged in user, when I am viewing reviews of a recipe on the `recipes/:recipeId` page, I can delete the reviews that I have added,
+    * so that when I no longer want my review to be displayed publicly, I can remove it from the site.
+* I will be able to see an interactable `Delete Review` button next to the reviews that I have created.
+* If I click the `Delete Review` button, my review will be deleted and will not appear on the page.
+* I will not be able to delete another user's review.
+* I will be able to leave another review for the same recipe without any issues.
 
 #### Acceptance Criteria
-- [ ] When I view a review that I created, I can click a button to delete their review.
-- [ ] When I click the button, the review will be removed from Recipeople, and will no longer be visible to any user.
+- [ ] When logged in users are viewing a recipe on the `/recipes/:recipeId` page, they will see an interactable `Delete Review` button next to reviews that they have created.
+- [ ] After pressing the `Delete Review` button, the review will disappear.
+- [ ] Only the user who has left the review will be authorized to delete the review.
+- [ ] The user will be able to leave another review for the same recipe.
