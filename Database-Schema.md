@@ -64,7 +64,7 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | userName      | string    | not null, unique               |
-| password      | string    | not null                       |
+| hashedPassword| string    | not null                       |
 | email         | string    | not null, unique               |
 | imageId       | integer   |                                |
 
