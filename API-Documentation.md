@@ -21,21 +21,20 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/recipecollections`
   * `DELETE /api/recipecollections/:id`
 
-## Search box
-
-* Users can search recipes by keyword in search box without causing a refresh/redirect.
-
-  * `GET /api/recipes`
-
 ## Cooked or Will Cook 
 
-* Users can mark or unmark a recipe as "Cooked" or "Will Cook" without causing a refresh/redirect.. 
+* Users can mark or unmark a recipe as "Cooked" or "Will Cook" without causing a refresh/redirect. 
 
   * `POST /api/recipes/:id/cooked`
   * `POST /api/recipes/:id/will-cook`
   * `DELETE /api/recipes/:id/cooked`
   * `DELETE /api/recipes/:id/will-cook`
 
+## Search box (bonus)
+
+* Users can search recipes by keyword in search box without causing a refresh/redirect.
+
+  * `GET /api/recipes`
 
 ## Sorting recipes (bonus)
 
