@@ -5,17 +5,17 @@
 This page displays a search bar, login/signup or logout buttons, navigation bar with links to navigate the site, as well as the nine highest rating recipes.
 * GET /
 
-## `/login`
+## `/users/login`
 ### Log in page
 This page displays a log in form.
-* GET /login
-* POST /login
+* GET /users/login
+* POST /users/login
 
-## `/signup`
+## `/users/signup`
 ### Sign up page
 This page displays a signup form.
-* GET /signup
-* POST /signup
+* GET /users/signup
+* POST /users/signup
 
 ## `/recipes/new`
 ### Form for new recipe
