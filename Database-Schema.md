@@ -10,7 +10,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| url         | url       | not null              |
+| url         | string    | not null              |
 
 
 ## `tagcategories`
