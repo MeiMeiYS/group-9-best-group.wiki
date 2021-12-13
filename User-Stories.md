@@ -191,28 +191,23 @@
 - [ ] When the user submits their review, the review will appear on the page.
 
 ### Viewing Reviews of a Recipe
-* story
-    * follow up/sub story
+* As a logged in or logged out user, I can view all reviews on any recipe to determine whether I'd like to add it to a collection.
 
 #### Acceptance Criteria
-- [ ]
-- [ ]
-- [ ]
+- [ ] When I am on a recipe’s page, they can view the 9 most recent reviews left by any user on that recipe
+- [ ] As a logged-in user, when I am viewing my user-page, I can view their most 9 recent reviews for any recipe.
 
 ### Editing a Review of a Recipe
-* story
-    * follow up/sub story
+* As a logged in user, I can edit the recipes that I created so that I can fix any errors or make changes to a review that I had written prior.
 
 #### Acceptance Criteria
-- [ ]
-- [ ]
-- [ ]
+- [ ] As a registered user, when I am viewing a comment that I had created, an edit button will be visible to me.
+- [ ] After pressing the button, I will see a form that is pre-filled with my review’s information. I can then change any review fields and re-submit if all required fields are provided.
+- [ ] If I attempt to update my review to include invalid values for any fields, the original review will remain.
 
 ### Deleting a Review of a Recipe
-* story
-    * follow up/sub story
+* As a logged in user, I can delete the reviews that I added to any recipe, so that when I no longer want my review to be displayed publicly, I can remove it from the site.
 
 #### Acceptance Criteria
-- [ ]
-- [ ]
-- [ ]
+- [ ] When I view a review that I created, I can click a button to delete their review.
+- [ ] When I click the button, the review will be removed from Recipeople, and will no longer be visible to any user.
