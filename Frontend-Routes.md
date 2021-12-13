@@ -37,7 +37,7 @@ This page displays a specific recipe details, login/signup or logout buttons, na
 ## `/recipes/:id/edit`
 ### Recipe details
 This page displays a form with which a logged in user can edit their previous created recipe, delete this recipe, a logout button, as well as a navigation bar with links to navigate the site
-* GET /recipes/:id
+* GET /recipes/:id/edit
 
 ## `/users/:id`
 ### User info and collections
@@ -46,8 +46,8 @@ A logged in user can view their own profile image and collections at this page, 
 
 ## `/users/:id/edit`
 ### A logged in user can upload, update, and/or delete their own user icon image at this page.
-* GET /users/:id
-* POST /images/:userId
+* GET /users/:id/edit
+* POST /images/:id
 
 
 
