@@ -19,6 +19,13 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/recipecollections`
   * `DELETE /api/recipecollections/:id`
 
+## Search box
+
+* Users can search recipes by keyword in search box without causing a refresh/redirect.
+
+  * `GET /api/recipes`
+
 ## Sorting recipes (bonus)
 
 * A logged in user can sort recipes in different ways without causing a refresh/redirect.
+
