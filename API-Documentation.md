@@ -4,8 +4,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Reviews/Comments
 
-* A logged in user may delete one of their own Reviews/Comments, removing it from the list of visible Reviews/Comments without causing a refresh/redirect.
+* A logged in user may view, post, and delete one of their own Reviews/Comments, adding and removing it from the list of visible Reviews/Comments without causing a refresh/redirect.
 
+  * `GET /api/reviews/:id`
+  * `POST /api/reviews`
   * `DELETE /api/reviews/:id`
 
 ## Collections
@@ -25,8 +27,19 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/recipes`
 
+## Cooked or Will Cook 
+
+* Users can mark or unmark a recipe as "Cooked" or "Will Cook" without causing a refresh/redirect.. 
+
+  * `POST /api/recipes/:id/cooked`
+  * `POST /api/recipes/:id/will-cook`
+  * `DELETE /api/recipes/:id/cooked`
+  * `DELETE /api/recipes/:id/will-cook`
+
+
 ## Sorting recipes (bonus)
 
 * A logged in user can sort recipes in different ways without causing a refresh/redirect.
 
   * `GET /api/recipes`
+
