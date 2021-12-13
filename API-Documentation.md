@@ -19,7 +19,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user can add or remove a recipe from a collection without causing a refresh/redirect.
   
   * `POST /api/recipecollections`
-  * `DELETE /api/recipecollections/:id`
+  * `DELETE /api/recipecollections/q=recipeId:id;collectionId:id`
 
 ## Cooked or Will Cook 
 
