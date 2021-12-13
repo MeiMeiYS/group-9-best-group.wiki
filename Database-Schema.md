@@ -63,7 +63,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userName      | string    | not null, unique               |
+| userName      | string(50)| not null, unique               |
 | hashedPassword| string    | not null                       |
 | email         | string    | not null, unique               |
 | imageId       | integer   |                                |
