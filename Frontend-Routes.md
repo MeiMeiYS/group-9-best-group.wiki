@@ -49,9 +49,9 @@ A logged in user can view their own profile image and collections at this page, 
 ## `/users/:id/edit`
 ### A logged in user can upload, update, and/or delete their own user icon image at this page.
 * GET /users/:id/edit
-* POST /users/:id/image
-* PUT /users/:id/image
-* DELETE /users/:id/image
+* POST /users/:id/image/new
+* PUT /users/:id/image/edit
+* DELETE /users/:id/image/delete
 
 
 
