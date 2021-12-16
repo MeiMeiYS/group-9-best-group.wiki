@@ -18,8 +18,7 @@ ReciPeople, A recipe sharing site, is a website for users to share their own rec
 * Logged in users can create a collection.  
 * Logged in users can delete a collection.  
 * Logged in users can add recipes to a collection.  
-* Logged in users can remove recipes from a collection.  
-* All users can see other users' collections.  
+* Logged in users can remove recipes from a collection.   
 
 ## 5. Reviews
 * Logged in users can post reviews on recipes and include an optional image.
