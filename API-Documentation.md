@@ -27,6 +27,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/recipes/:id/cooked`
   * `POST /api/recipes/:id/will-cook`
+  * `PUT /api/recipes/:id/cooked`
+  * `PUT /api/recipes/:id/will-cook`
   * `DELETE /api/recipes/:id/cooked`
   * `DELETE /api/recipes/:id/will-cook`
 
