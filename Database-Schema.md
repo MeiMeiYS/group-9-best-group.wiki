@@ -1,4 +1,7 @@
 # **Database Schema**
+DB diagram link: [here]
+
+
 ## `roles`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -145,3 +148,5 @@
 * recipeId references `recipes` table
 * ingredientId references `ingredients` table
 * measurementId references `measurements` table
+
+[here]: https://dbdiagram.io/d/61afe26a8c901501c0e5914b
