@@ -1,5 +1,3 @@
-# **Database Schema**
-
 ## `/`
 ### Home page
 This page displays a search bar, login/signup or logout buttons, navigation bar with links to navigate the site, as well as the nine highest rating recipes.
